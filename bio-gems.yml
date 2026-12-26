@@ -1,9 +1,9 @@
 ---
 - name: bio
-  downloads: 907074
+  downloads: 907204
   version: 2.0.6
   version_created_at: '2025-03-08T01:15:45.822Z'
-  version_downloads: 39921
+  version_downloads: 39945
   platform: ruby
   ruby_abi:
   authors: BioRuby project
@@ -28,10 +28,10 @@
     development: []
     runtime: []
 - name: bio-samtools
-  downloads: 139112
+  downloads: 139133
   version: 2.6.2
   version_created_at: '2018-01-11T00:55:22.555Z'
-  version_downloads: 6265
+  version_downloads: 6267
   platform: ruby
   ruby_abi:
   authors: Ricardo Ramirez-Gonzalez, Dan MacLean, Raoul J.P. Bonnal
@@ -151,10 +151,10 @@
     - name: thor
       requirements: "~> 0.19.3"
 - name: bio-bgzf
-  downloads: 78161
+  downloads: 78162
   version: 0.2.1
   version_created_at: '2012-08-06T19:05:37.870Z'
-  version_downloads: 64982
+  version_downloads: 64983
   platform: ruby
   ruby_abi:
   authors: Artem Tarasov, Clayton Wheeler
@@ -188,10 +188,10 @@
       requirements: "~> 2.10.0"
     runtime: []
 - name: bio-fastqc
-  downloads: 70030
+  downloads: 70031
   version: 0.10.8
   version_created_at: '2018-07-26T06:15:47.507Z'
-  version_downloads: 3301
+  version_downloads: 3302
   platform: ruby
   ruby_abi:
   authors: Tazro Inutano Ohta
@@ -243,10 +243,10 @@
     - name: thor
       requirements: "~> 0.19.1"
 - name: bio-svgenes
-  downloads: 68666
+  downloads: 68668
   version: 0.4.1
   version_created_at: '2014-01-06T09:45:10.714Z'
-  version_downloads: 15532
+  version_downloads: 15534
   platform: ruby
   ruby_abi:
   authors: Dan MacLean
@@ -316,10 +316,10 @@
     - name: rest-client
       requirements: "~> 1.7"
 - name: bio-blastxmlparser
-  downloads: 60264
+  downloads: 60274
   version: 2.0.4
   version_created_at: '2015-09-16T06:44:58.703Z'
-  version_downloads: 9589
+  version_downloads: 9599
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -387,10 +387,10 @@
     - name: kyotocabinet-ruby
       requirements: "~> 1.27.1"
 - name: bio-grid
-  downloads: 51635
+  downloads: 51638
   version: 0.3.3
   version_created_at: '2012-10-25T13:35:19.450Z'
-  version_downloads: 5673
+  version_downloads: 5674
   platform: ruby
   ruby_abi:
   authors: Francesco Strozzi
@@ -427,10 +427,10 @@
     - name: uuid
       requirements: ">= 0"
 - name: bio-vcf
-  downloads: 50446
+  downloads: 50448
   version: 0.9.5
   version_created_at: '2021-01-18T08:20:08.520Z'
-  version_downloads: 9047
+  version_downloads: 9048
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -567,10 +567,10 @@
     - name: test-unit
       requirements: ">= 0"
 - name: bio-alignment
-  downloads: 41669
+  downloads: 41670
   version: 0.1.0
   version_created_at: '2017-10-10T09:36:09.884Z'
-  version_downloads: 3842
+  version_downloads: 3843
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -595,10 +595,10 @@
     development: []
     runtime: []
 - name: bio-logger
-  downloads: 41480
+  downloads: 41494
   version: 1.0.1
   version_created_at: '2012-04-02T11:04:58.719Z'
-  version_downloads: 20587
+  version_downloads: 20601
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -847,10 +847,10 @@
     - name: thor
       requirements: "= 0.14.6"
 - name: bio-pipengine
-  downloads: 33508
+  downloads: 33509
   version: 0.9.7
   version_created_at: '2017-08-28T08:02:35.924Z'
-  version_downloads: 3418
+  version_downloads: 3419
   platform: ruby
   ruby_abi:
   authors: Francesco Strozzi, Raoul Jean Pierre Bonnal
@@ -881,7 +881,7 @@
     - name: trollop
       requirements: ">= 2.1.2"
 - name: bio-faster
-  downloads: 33452
+  downloads: 33453
   version: 0.4.5
   version_created_at: '2012-06-13T10:53:06.185Z'
   version_downloads: 6671
@@ -925,7 +925,7 @@
     - name: ffi
       requirements: ">= 0"
 - name: bio-polyploid-tools
-  downloads: 136600
+  downloads: 136602
   version: 1.2.1
   version_created_at: '2021-05-10T08:28:42.442Z'
   version_downloads: 3873
@@ -968,10 +968,10 @@
     - name: systemu
       requirements: ">= 2.5.2"
 - name: bio-velvet
-  downloads: 29885
+  downloads: 29886
   version: 0.6.0
   version_created_at: '2015-01-09T05:47:28.928Z'
-  version_downloads: 5355
+  version_downloads: 5356
   platform: ruby
   ruby_abi:
   authors: Ben J Woodcroft
@@ -1020,10 +1020,10 @@
     - name: systemu
       requirements: "~> 2.6"
 - name: bio-bigbio
-  downloads: 28761
+  downloads: 28762
   version: 0.1.6
   version_created_at: '2014-05-16T11:31:16.797Z'
-  version_downloads: 5516
+  version_downloads: 5517
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -1058,10 +1058,10 @@
     - name: bio-logger
       requirements: ">= 0"
 - name: bio-commandeer
-  downloads: 28677
+  downloads: 28678
   version: 0.4.0
   version_created_at: '2017-08-10T11:59:16.511Z'
-  version_downloads: 6054
+  version_downloads: 6055
   platform: ruby
   ruby_abi:
   authors: Ben J. Woodcroft
@@ -1099,7 +1099,7 @@
     - name: systemu
       requirements: "~> 2.6"
 - name: bio-signalp
-  downloads: 27534
+  downloads: 27535
   version: 0.3.1
   version_created_at: '2014-08-04T23:04:16.371Z'
   version_downloads: 5283
@@ -1140,10 +1140,10 @@
     - name: bio-logger
       requirements: "~> 1.0"
 - name: bio-phyta
-  downloads: 25670
+  downloads: 25671
   version: 0.9.4
   version_created_at: '2011-12-07T10:23:30.050Z'
-  version_downloads: 6408
+  version_downloads: 6409
   platform: ruby
   ruby_abi:
   authors: Philipp Comans
@@ -1188,10 +1188,10 @@
     - name: trollop
       requirements: ">= 1.16.2"
 - name: bio-sambamba
-  downloads: 22939
+  downloads: 22940
   version: 0.0.5
   version_created_at: '2012-08-20T08:38:29.374Z'
-  version_downloads: 5816
+  version_downloads: 5817
   platform: ruby
   ruby_abi:
   authors: Artem Tarasov
@@ -1236,10 +1236,10 @@
     - name: msgpack
       requirements: ">= 0.4.7"
 - name: bio-assembly
-  downloads: 21323
+  downloads: 21325
   version: 0.1.0
   version_created_at: '2011-01-12T18:14:20.839Z'
-  version_downloads: 6734
+  version_downloads: 6736
   platform: ruby
   ruby_abi:
   authors: Chase Miller, Francesco Strozzi
@@ -1276,10 +1276,10 @@
     - name: bio
       requirements: ">= 1.4.1"
 - name: bio-nexml
-  downloads: 20925
+  downloads: 20926
   version: 1.1.0
   version_created_at: '2012-05-09T06:15:27.128Z'
-  version_downloads: 6069
+  version_downloads: 6070
   platform: ruby
   ruby_abi:
   authors: Rutger Vos, Anurag Priyam
@@ -1308,10 +1308,10 @@
     - name: libxml-ruby
       requirements: "= 1.1.4"
 - name: bio-ucsc-api
-  downloads: 83588
+  downloads: 83597
   version: 0.6.5
   version_created_at: '2018-05-11T08:24:36.148Z'
-  version_downloads: 3784
+  version_downloads: 3785
   platform: ruby
   ruby_abi:
   authors: Hiroyuki Mishima, Jan Aerts
@@ -1360,10 +1360,10 @@
     - name: safe_attributes
       requirements: "~> 1.0.10"
 - name: bio-plasmoap
-  downloads: 17540
+  downloads: 17541
   version: 0.1.1
   version_created_at: '2016-04-14T10:13:52.998Z'
-  version_downloads: 4543
+  version_downloads: 4544
   platform: ruby
   ruby_abi:
   authors: Ben J Woodcroft
@@ -1431,10 +1431,10 @@
     - name: bio
       requirements: ">= 1"
 - name: bio-tabix
-  downloads: 17302
+  downloads: 17304
   version: 1.0.1
   version_created_at: '2013-09-30T14:05:37.762Z'
-  version_downloads: 5125
+  version_downloads: 5127
   platform: ruby
   ruby_abi:
   authors: throwern
@@ -1471,10 +1471,10 @@
     - name: ffi
       requirements: ">= 0"
 - name: bio-octopus
-  downloads: 16373
+  downloads: 16374
   version: 0.1.1
   version_created_at: '2011-05-02T01:33:19.844Z'
-  version_downloads: 6566
+  version_downloads: 6567
   platform: ruby
   ruby_abi:
   authors: Ben J Woodcroft
@@ -1558,10 +1558,10 @@
     - name: bio
       requirements: ">= 0"
 - name: bio-bwa
-  downloads: 16014
+  downloads: 16015
   version: 0.2.2
   version_created_at: '2011-04-15T13:22:40.740Z'
-  version_downloads: 6681
+  version_downloads: 6682
   platform: ruby
   ruby_abi:
   authors: Francesco Strozzi
@@ -1603,10 +1603,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-lazyblastxml
-  downloads: 15370
+  downloads: 15371
   version: 0.4.0
   version_created_at: '2011-06-01T02:18:05.499Z'
-  version_downloads: 6262
+  version_downloads: 6263
   platform: ruby
   ruby_abi:
   authors: robsyme
@@ -1645,10 +1645,10 @@
     - name: libxml-ruby
       requirements: ">= 2.0.5"
 - name: bio-liftover
-  downloads: 15047
+  downloads: 15048
   version: 1.3.0
   version_created_at: '2014-03-11T14:12:55.282Z'
-  version_downloads: 4874
+  version_downloads: 4875
   platform: ruby
   ruby_abi:
   authors: Andrei Rozanski
@@ -1785,10 +1785,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-rdf
-  downloads: 14251
+  downloads: 14252
   version: 0.0.2
   version_created_at: '2012-05-23T07:44:24.909Z'
-  version_downloads: 6475
+  version_downloads: 6476
   platform: ruby
   ruby_abi:
   authors: Pjotr Prins
@@ -1903,10 +1903,10 @@
     development: []
     runtime: []
 - name: bio-unichem
-  downloads: 13834
+  downloads: 13835
   version: 0.3.0
   version_created_at: '2013-02-09T14:54:24.582Z'
-  version_downloads: 5781
+  version_downloads: 5782
   platform: ruby
   ruby_abi:
   authors: Mitsuteru Nakao
@@ -1944,10 +1944,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-sra
-  downloads: 13435
+  downloads: 13436
   version: 0.3.1
   version_created_at: '2015-12-21T06:44:38.882Z'
-  version_downloads: 4182
+  version_downloads: 4183
   platform: ruby
   ruby_abi:
   authors: Ben J. Woodcroft
@@ -2033,10 +2033,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-basespace-sdk
-  downloads: 46084
+  downloads: 46091
   version: 0.1.7
   version_created_at: '2013-08-08T11:09:28.252Z'
-  version_downloads: 29526
+  version_downloads: 29528
   platform: ruby
   ruby_abi:
   authors: Joachim Baran, Raoul Bonnal, Eri Kibukawa, Francesco Strozzi, Toshiaki
@@ -2079,10 +2079,10 @@
     - name: getopt
       requirements: ">= 1.4.1"
 - name: bio-twobit
-  downloads: 12118
+  downloads: 12121
   version: 0.2.4
   version_created_at: '2025-11-12T10:24:08.307Z'
-  version_downloads: 613
+  version_downloads: 614
   platform: ruby
   ruby_abi:
   authors: kojix2
@@ -2108,10 +2108,10 @@
     development: []
     runtime: []
 - name: bio-protparam
-  downloads: 11465
+  downloads: 11466
   version: 0.2.0
   version_created_at: '2012-12-27T04:23:46.323Z'
-  version_downloads: 6996
+  version_downloads: 6997
   platform: ruby
   ruby_abi:
   authors: hryk
@@ -2204,7 +2204,7 @@
     - name: ruby-ensembl-api
       requirements: "= 1.0.1"
 - name: bio-mummer
-  downloads: 10529
+  downloads: 10530
   version: 0.2.1
   version_created_at: '2015-03-31T03:32:46.915Z'
   version_downloads: 4469
@@ -2292,49 +2292,11 @@
       requirements: ">= 0.0.1"
     - name: progressbar
       requirements: ">= 0"
-- name: bio-shell
-  downloads: 9467
-  version: 1.0.1
-  version_created_at: '2021-11-08T13:34:38.439Z'
-  version_downloads: 3584
-  platform: ruby
-  ruby_abi:
-  authors: BioRuby project
-  info: BioRuby Shell is a command line interface on BioRuby open source bioinformatics
-    library. It provides easy-to-use analysis environment for bioinformatics.
-  licenses: []
-  metadata: {}
-  yanked: false
-  sha: 0adddaab0e1579940820829b777d0f567859e914c2bb2feca3d6c9b12dfbe390
-  spec_sha: 2b38da68c1a79e89e7b63b0d4bf053d0705bf9507e2a63888558dec3bef7a5c4
-  project_uri: https://rubygems.org/gems/bio-shell
-  gem_uri: https://rubygems.org/gems/bio-shell-1.0.1.gem
-  homepage_uri: https://github.com/bioruby/bioruby-shell
-  wiki_uri:
-  documentation_uri: https://www.rubydoc.info/gems/bio-shell/1.0.1
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bundler
-      requirements: ">= 2.2.10"
-    - name: rake
-      requirements: ">= 12.3.3"
-    - name: rdoc
-      requirements: ">= 6.3.1"
-    - name: test-unit
-      requirements: "~> 3"
-    runtime:
-    - name: bio
-      requirements: ">= 2.0.0"
 - name: bio-statsample-glm
-  downloads: 34066
+  downloads: 34068
   version: 0.1.1
   version_created_at: '2013-09-23T12:15:20.766Z'
-  version_downloads: 30206
+  version_downloads: 30208
   platform: ruby
   ruby_abi:
   authors: Ankur Goel
@@ -2382,11 +2344,49 @@
       requirements: "= 3.2.10"
     - name: statsample
       requirements: ">= 1.2.0"
+- name: bio-shell
+  downloads: 9469
+  version: 1.0.1
+  version_created_at: '2021-11-08T13:34:38.439Z'
+  version_downloads: 3584
+  platform: ruby
+  ruby_abi:
+  authors: BioRuby project
+  info: BioRuby Shell is a command line interface on BioRuby open source bioinformatics
+    library. It provides easy-to-use analysis environment for bioinformatics.
+  licenses: []
+  metadata: {}
+  yanked: false
+  sha: 0adddaab0e1579940820829b777d0f567859e914c2bb2feca3d6c9b12dfbe390
+  spec_sha: 2b38da68c1a79e89e7b63b0d4bf053d0705bf9507e2a63888558dec3bef7a5c4
+  project_uri: https://rubygems.org/gems/bio-shell
+  gem_uri: https://rubygems.org/gems/bio-shell-1.0.1.gem
+  homepage_uri: https://github.com/bioruby/bioruby-shell
+  wiki_uri:
+  documentation_uri: https://www.rubydoc.info/gems/bio-shell/1.0.1
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bundler
+      requirements: ">= 2.2.10"
+    - name: rake
+      requirements: ">= 12.3.3"
+    - name: rdoc
+      requirements: ">= 6.3.1"
+    - name: test-unit
+      requirements: "~> 3"
+    runtime:
+    - name: bio
+      requirements: ">= 2.0.0"
 - name: bio-gggenome
-  downloads: 9080
+  downloads: 9082
   version: 0.2.0
   version_created_at: '2013-08-13T14:10:32.689Z'
-  version_downloads: 5278
+  version_downloads: 5280
   platform: ruby
   ruby_abi:
   authors: Mitsuteru Nakao
@@ -2421,10 +2421,10 @@
       requirements: "~> 3.12"
     runtime: []
 - name: bio-ipcress
-  downloads: 8994
+  downloads: 8995
   version: 0.1.0
   version_created_at: '2017-01-09T05:09:25.224Z'
-  version_downloads: 4013
+  version_downloads: 4014
   platform: ruby
   ruby_abi:
   authors: Ben J Woodcroft
@@ -2462,10 +2462,10 @@
     - name: bio
       requirements: ">= 1.4.2"
 - name: bio-nwk
-  downloads: 8764
+  downloads: 8766
   version: 0.1.4
   version_created_at: '2022-04-06T07:23:50.620Z'
-  version_downloads: 1958
+  version_downloads: 1960
   platform: ruby
   ruby_abi:
   authors: Sishuo Wang
@@ -2538,10 +2538,10 @@
     - name: bio-samtools
       requirements: ">= 0.6.2"
 - name: bio-repeatmasker
-  downloads: 8332
+  downloads: 8333
   version: 0.0.3
   version_created_at: '2014-01-23T01:00:56.459Z'
-  version_downloads: 4838
+  version_downloads: 4839
   platform: ruby
   ruby_abi:
   authors: Andrei Rozanski
@@ -2565,10 +2565,10 @@
     development: []
     runtime: []
 - name: bio-tm_hmm
-  downloads: 28839
+  downloads: 28840
   version: 0.2.4
   version_created_at: '2017-04-06T07:57:43.742Z'
-  version_downloads: 3619
+  version_downloads: 3620
   platform: ruby
   ruby_abi:
   authors: Ben J. Woodcroft
@@ -2724,7 +2724,7 @@
     - name: parallel
       requirements: "~> 1.4"
 - name: bio-kmer_counter
-  downloads: 26992
+  downloads: 26993
   version: 0.1.2
   version_created_at: '2013-05-30T04:06:14.659Z'
   version_downloads: 5666
@@ -2951,10 +2951,10 @@
       requirements: ">= 3.0.0"
     runtime: []
 - name: bio-fasta_retrieve
-  downloads: 23273
+  downloads: 23274
   version: 0.0.7
   version_created_at: '2015-08-27T10:51:39.816Z'
-  version_downloads: 4313
+  version_downloads: 4314
   platform: ruby
   ruby_abi:
   authors: Andrei Rozanski
@@ -3025,10 +3025,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-hello
-  downloads: 6472
+  downloads: 6473
   version: 0.0.0
   version_created_at: '2010-12-31T04:24:19.169Z'
-  version_downloads: 6472
+  version_downloads: 6473
   platform: ruby
   ruby_abi:
   authors: Toshiaki Katayama
@@ -3057,45 +3057,6 @@
       requirements: "~> 1.0.0"
     - name: jeweler
       requirements: "~> 1.5.2"
-    - name: rcov
-      requirements: ">= 0"
-    - name: shoulda
-      requirements: ">= 0"
-    runtime: []
-- name: bio-exportpred
-  downloads: 6294
-  version: 0.0.1
-  version_created_at: '2012-01-20T01:00:12.037Z'
-  version_downloads: 6294
-  platform: ruby
-  ruby_abi:
-  authors: Ben J Woodcroft
-  info: Wrapper around the ExportPred algorithm for predicting P. falciparum exported
-    proteins. Requires local install of the program, which is available from http://bioinf.wehi.edu.au/exportpred/
-  licenses:
-  metadata:
-    homepage_uri: http://github.com/wwood/bioruby-exportpred
-  yanked: false
-  sha: 49439427fb5c0e33eb43d6e71f067d87bd5693911b8cdbe54fb61969d4050b3d
-  spec_sha: 699ce435da6b1050a5c4e5d61b07aad1f0590c8c4c7d3d689d83e701ee4babe9
-  project_uri: https://rubygems.org/gems/bio-exportpred
-  gem_uri: https://rubygems.org/gems/bio-exportpred-0.0.1.gem
-  homepage_uri: http://github.com/wwood/bioruby-exportpred
-  wiki_uri:
-  documentation_uri:
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bio
-      requirements: ">= 1.4.2"
-    - name: bundler
-      requirements: "~> 1.0.0"
-    - name: jeweler
-      requirements: "~> 1.6.4"
     - name: rcov
       requirements: ">= 0"
     - name: shoulda
@@ -3151,6 +3112,45 @@
       requirements: "~> 0.6"
     - name: ffi
       requirements: "~> 1.9"
+- name: bio-exportpred
+  downloads: 6294
+  version: 0.0.1
+  version_created_at: '2012-01-20T01:00:12.037Z'
+  version_downloads: 6294
+  platform: ruby
+  ruby_abi:
+  authors: Ben J Woodcroft
+  info: Wrapper around the ExportPred algorithm for predicting P. falciparum exported
+    proteins. Requires local install of the program, which is available from http://bioinf.wehi.edu.au/exportpred/
+  licenses:
+  metadata:
+    homepage_uri: http://github.com/wwood/bioruby-exportpred
+  yanked: false
+  sha: 49439427fb5c0e33eb43d6e71f067d87bd5693911b8cdbe54fb61969d4050b3d
+  spec_sha: 699ce435da6b1050a5c4e5d61b07aad1f0590c8c4c7d3d689d83e701ee4babe9
+  project_uri: https://rubygems.org/gems/bio-exportpred
+  gem_uri: https://rubygems.org/gems/bio-exportpred-0.0.1.gem
+  homepage_uri: http://github.com/wwood/bioruby-exportpred
+  wiki_uri:
+  documentation_uri:
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bio
+      requirements: ">= 1.4.2"
+    - name: bundler
+      requirements: "~> 1.0.0"
+    - name: jeweler
+      requirements: "~> 1.6.4"
+    - name: rcov
+      requirements: ">= 0"
+    - name: shoulda
+      requirements: ">= 0"
+    runtime: []
 - name: bio-biolinux
   downloads: 6226
   version: 0.1.0
@@ -3193,6 +3193,42 @@
       requirements: "= 0.0.1"
     - name: bio-core-ext
       requirements: "= 0.0.1"
+- name: bio-isoelectric_point
+  downloads: 20909
+  version: 0.1.3
+  version_created_at: '2012-03-01T06:16:49.922Z'
+  version_downloads: 6735
+  platform: ruby
+  ruby_abi:
+  authors: George Githinji, Pascal Betz
+  info: 'A bioruby plugin for calculating the isoelectric point of a protein '
+  licenses:
+  metadata:
+    homepage_uri: http://github.com/georgeG/bioruby-isoelectric_point
+  yanked: false
+  sha: 744f197fb06803c78d41dc6dbab1aec14070d059ab6dff0c778b2d32a9875659
+  spec_sha: c3fd36909dfd493da387f33e1dd140930d3de76ba519e7618e30719fbcc6f1eb
+  project_uri: https://rubygems.org/gems/bio-isoelectric_point
+  gem_uri: https://rubygems.org/gems/bio-isoelectric_point-0.1.3.gem
+  homepage_uri: http://github.com/georgeG/bioruby-isoelectric_point
+  wiki_uri:
+  documentation_uri:
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bio
+      requirements: ">= 1.4.2"
+    - name: bundler
+      requirements: "~> 1.0.22"
+    - name: jeweler
+      requirements: "~> 1.8.3"
+    - name: shoulda
+      requirements: "~> 2.11.3"
+    runtime: []
 - name: bio-ensembl
   downloads: 6166
   version: 1.1.0
@@ -3243,10 +3279,10 @@
     - name: mysql
       requirements: ">= 0"
 - name: bio-hydropathy
-  downloads: 6109
+  downloads: 6110
   version: 0.0.1
   version_created_at: '2012-01-26T06:26:30.290Z'
-  version_downloads: 6109
+  version_downloads: 6110
   platform: ruby
   ruby_abi:
   authors: Ben J Woodcroft
@@ -3279,42 +3315,6 @@
       requirements: ">= 0"
     - name: shoulda
       requirements: ">= 0"
-    runtime: []
-- name: bio-isoelectric_point
-  downloads: 20908
-  version: 0.1.3
-  version_created_at: '2012-03-01T06:16:49.922Z'
-  version_downloads: 6734
-  platform: ruby
-  ruby_abi:
-  authors: George Githinji, Pascal Betz
-  info: 'A bioruby plugin for calculating the isoelectric point of a protein '
-  licenses:
-  metadata:
-    homepage_uri: http://github.com/georgeG/bioruby-isoelectric_point
-  yanked: false
-  sha: 744f197fb06803c78d41dc6dbab1aec14070d059ab6dff0c778b2d32a9875659
-  spec_sha: c3fd36909dfd493da387f33e1dd140930d3de76ba519e7618e30719fbcc6f1eb
-  project_uri: https://rubygems.org/gems/bio-isoelectric_point
-  gem_uri: https://rubygems.org/gems/bio-isoelectric_point-0.1.3.gem
-  homepage_uri: http://github.com/georgeG/bioruby-isoelectric_point
-  wiki_uri:
-  documentation_uri:
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bio
-      requirements: ">= 1.4.2"
-    - name: bundler
-      requirements: "~> 1.0.22"
-    - name: jeweler
-      requirements: "~> 1.8.3"
-    - name: shoulda
-      requirements: "~> 2.11.3"
     runtime: []
 - name: bio-dbsnp
   downloads: 6090
@@ -3355,10 +3355,10 @@
       requirements: "~> 2.3.0"
     runtime: []
 - name: bio-phyloxml
-  downloads: 6074
+  downloads: 6075
   version: 0.9.0
   version_created_at: '2012-05-24T17:03:43.643Z'
-  version_downloads: 6074
+  version_downloads: 6075
   platform: ruby
   ruby_abi:
   authors: Diana Jaunzeikare, Clayton Wheeler
@@ -3431,10 +3431,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-incanter
-  downloads: 5939
+  downloads: 5940
   version: 0.1.0
   version_created_at: '2012-08-06T15:08:41.459Z'
-  version_downloads: 5939
+  version_downloads: 5940
   platform: ruby
   ruby_abi:
   authors: Matteo Picciolini
@@ -3542,10 +3542,10 @@
     development: []
     runtime: []
 - name: bio-genomic-interval
-  downloads: 18756
+  downloads: 18757
   version: 0.1.2
   version_created_at: '2011-04-20T06:56:14.307Z'
-  version_downloads: 9320
+  version_downloads: 9321
   platform: ruby
   ruby_abi:
   authors: Hiroyuki Mishima
@@ -3761,53 +3761,11 @@
     - name: simplecov
       requirements: ">= 0"
     runtime: []
-- name: bio-kallisto
-  downloads: 4689
-  version: 0.1.0
-  version_created_at: '2015-10-05T21:50:10.764Z'
-  version_downloads: 4689
-  platform: ruby
-  ruby_abi:
-  authors: homonecloco
-  info: Basic wrapper for the Kallistio Mapper
-  licenses:
-  - MIT
-  metadata: {}
-  yanked: false
-  sha: 57f668128b29f38ff47e976776c6edb544c0095482adcf7aec9fbd7c41a52b6c
-  spec_sha: 41595726fb8f9e0d5ade26ee1b4615c19e40bcb8e399122084d155c8325198fb
-  project_uri: https://rubygems.org/gems/bio-kallisto
-  gem_uri: https://rubygems.org/gems/bio-kallisto-0.1.0.gem
-  homepage_uri: http://github.com/homonecloco/bioruby-kallisto
-  wiki_uri:
-  documentation_uri: https://www.rubydoc.info/gems/bio-kallisto/0.1.0
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bio
-      requirements: ">= 1.4.2"
-    - name: bundler
-      requirements: ">= 1.0.21"
-    - name: jeweler
-      requirements: ">= 2.0.1"
-    - name: rdoc
-      requirements: "~> 3.12"
-    - name: shoulda
-      requirements: ">= 0"
-    - name: simplecov
-      requirements: ">= 0"
-    runtime:
-    - name: systemu
-      requirements: ">= 2.5.2"
 - name: bio-pileup_iterator
-  downloads: 15435
+  downloads: 15437
   version: 0.0.4
   version_created_at: '2012-11-19T02:56:51.131Z'
-  version_downloads: 6018
+  version_downloads: 6020
   platform: ruby
   ruby_abi:
   authors: Ben J. Woodcroft
@@ -3850,6 +3808,48 @@
       requirements: ">= 1.0.0"
     - name: bio-samtools
       requirements: ">= 0.5.3"
+- name: bio-kallisto
+  downloads: 4690
+  version: 0.1.0
+  version_created_at: '2015-10-05T21:50:10.764Z'
+  version_downloads: 4690
+  platform: ruby
+  ruby_abi:
+  authors: homonecloco
+  info: Basic wrapper for the Kallistio Mapper
+  licenses:
+  - MIT
+  metadata: {}
+  yanked: false
+  sha: 57f668128b29f38ff47e976776c6edb544c0095482adcf7aec9fbd7c41a52b6c
+  spec_sha: 41595726fb8f9e0d5ade26ee1b4615c19e40bcb8e399122084d155c8325198fb
+  project_uri: https://rubygems.org/gems/bio-kallisto
+  gem_uri: https://rubygems.org/gems/bio-kallisto-0.1.0.gem
+  homepage_uri: http://github.com/homonecloco/bioruby-kallisto
+  wiki_uri:
+  documentation_uri: https://www.rubydoc.info/gems/bio-kallisto/0.1.0
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bio
+      requirements: ">= 1.4.2"
+    - name: bundler
+      requirements: ">= 1.0.21"
+    - name: jeweler
+      requirements: ">= 2.0.1"
+    - name: rdoc
+      requirements: "~> 3.12"
+    - name: shoulda
+      requirements: ">= 0"
+    - name: simplecov
+      requirements: ">= 0"
+    runtime:
+    - name: systemu
+      requirements: ">= 2.5.2"
 - name: bio-picard
   downloads: 4570
   version: 1.131.5
@@ -3884,10 +3884,10 @@
       requirements: "~> 10.0"
     runtime: []
 - name: bio-conduit
-  downloads: 4372
+  downloads: 4373
   version: 1.0.0
   version_created_at: '2015-09-04T21:01:27.480Z'
-  version_downloads: 4372
+  version_downloads: 4373
   platform: ruby
   ruby_abi:
   authors: Natapol Pornputtapong
@@ -3912,10 +3912,10 @@
     development: []
     runtime: []
 - name: bio-gff3-pltools
-  downloads: 14062
+  downloads: 14065
   version: 0.3.0
   version_created_at: '2012-08-07T13:09:30.199Z'
-  version_downloads: 5675
+  version_downloads: 5676
   platform: ruby
   ruby_abi:
   authors: Marjan Povolni
@@ -3955,11 +3955,48 @@
     - name: yard
       requirements: "~> 0.7"
     runtime: []
+- name: bio-ucsc-util
+  downloads: 13798
+  version: 0.1.2
+  version_created_at: '2012-10-02T16:33:16.336Z'
+  version_downloads: 5597
+  platform: ruby
+  ruby_abi:
+  authors: throwern
+  info: 'Ruby FFI binding of the ucsc kent src. Implemented utilities include: bigWigInfo,
+    bigWigSummary and wigToBigWig'
+  licenses:
+  metadata:
+    homepage_uri: http://github.com/throwern/bio-ucsc-util
+  yanked: false
+  sha: 30c8ef8dec1325488c8138d313591746338175c348bf42d0262ac066bd849045
+  spec_sha: 5ea018f94c6cfdb7fc8bcf7c1f8a317046c96a625578680b3c4be9104626b663
+  project_uri: https://rubygems.org/gems/bio-ucsc-util
+  gem_uri: https://rubygems.org/gems/bio-ucsc-util-0.1.2.gem
+  homepage_uri: http://github.com/throwern/bio-ucsc-util
+  wiki_uri:
+  documentation_uri:
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bundler
+      requirements: "~> 1.0"
+    - name: jeweler
+      requirements: "~> 1.8.3"
+    - name: rdoc
+      requirements: "~> 3.12"
+    runtime:
+    - name: ffi
+      requirements: ">= 0"
 - name: bio-jaspar
-  downloads: 4280
+  downloads: 4281
   version: 0.1.0
   version_created_at: '2015-09-30T22:07:21.452Z'
-  version_downloads: 4280
+  version_downloads: 4281
   platform: ruby
   ruby_abi:
   authors: Jessica Lee, Wasserman Lab
@@ -4000,43 +4037,6 @@
       requirements: ">= 1.4.2"
     - name: mysql2
       requirements: "~> 0.3.19"
-- name: bio-ucsc-util
-  downloads: 13798
-  version: 0.1.2
-  version_created_at: '2012-10-02T16:33:16.336Z'
-  version_downloads: 5597
-  platform: ruby
-  ruby_abi:
-  authors: throwern
-  info: 'Ruby FFI binding of the ucsc kent src. Implemented utilities include: bigWigInfo,
-    bigWigSummary and wigToBigWig'
-  licenses:
-  metadata:
-    homepage_uri: http://github.com/throwern/bio-ucsc-util
-  yanked: false
-  sha: 30c8ef8dec1325488c8138d313591746338175c348bf42d0262ac066bd849045
-  spec_sha: 5ea018f94c6cfdb7fc8bcf7c1f8a317046c96a625578680b3c4be9104626b663
-  project_uri: https://rubygems.org/gems/bio-ucsc-util
-  gem_uri: https://rubygems.org/gems/bio-ucsc-util-0.1.2.gem
-  homepage_uri: http://github.com/throwern/bio-ucsc-util
-  wiki_uri:
-  documentation_uri:
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bundler
-      requirements: "~> 1.0"
-    - name: jeweler
-      requirements: "~> 1.8.3"
-    - name: rdoc
-      requirements: "~> 3.12"
-    runtime:
-    - name: ffi
-      requirements: ">= 0"
 - name: bio-plates
   downloads: 4054
   version: 0.2.0
@@ -4082,10 +4082,10 @@
     - name: thor
       requirements: ">= 0"
 - name: bio-biosql
-  downloads: 3988
+  downloads: 3989
   version: 0.0.0
   version_created_at: '2016-06-17T03:39:50.984Z'
-  version_downloads: 3988
+  version_downloads: 3989
   platform: ruby
   ruby_abi:
   authors: BioRuby project
@@ -4124,10 +4124,10 @@
     - name: composite_primary_keys
       requirements: "~> 3.1.10"
 - name: bio-biostars-analytics
-  downloads: 11789
+  downloads: 11790
   version: 0.2.0
   version_created_at: '2014-04-08T03:47:37.252Z'
-  version_downloads: 4908
+  version_downloads: 4909
   platform: ruby
   ruby_abi:
   authors: Joachim Baran
@@ -4255,10 +4255,10 @@
     - name: mysql
       requirements: ">= 0"
 - name: bio-iqtree
-  downloads: 3394
+  downloads: 3395
   version: 0.1.2
   version_created_at: '2019-08-20T02:13:44.060Z'
-  version_downloads: 3277
+  version_downloads: 3278
   platform: ruby
   ruby_abi:
   authors: evolbeginner
@@ -4289,42 +4289,6 @@
       requirements: "~> 10.0"
     - name: rspec
       requirements: "~> 3.0"
-    runtime: []
-- name: bio-qtlHD
-  downloads: 3388
-  version: 0.0.1.alpha.1
-  version_created_at: '2011-11-16T12:48:33.862Z'
-  version_downloads: 3388
-  platform: ruby
-  ruby_abi:
-  authors: Pjotr Prins, Danny Arends, Karl Broman
-  info: Ruby tools and scripts for QTL mapping, part of the qtlHD project
-  licenses:
-  metadata:
-    homepage_uri: http://github.com/pjotrp/bioruby-qtlHD
-  yanked: false
-  sha: 13c26344c063e8def83b41a6cfc3bd13cc2afad110cb0fc387eed303adda1a13
-  spec_sha: 40373e310f45945f9766af3e934866a47f616682977c16f8f0bd129a496bb864
-  project_uri: https://rubygems.org/gems/bio-qtlHD
-  gem_uri: https://rubygems.org/gems/bio-qtlHD-0.0.1.alpha.1.gem
-  homepage_uri: http://github.com/pjotrp/bioruby-qtlHD
-  wiki_uri:
-  documentation_uri:
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development:
-    - name: bio
-      requirements: ">= 1.4.2"
-    - name: bundler
-      requirements: "~> 1.0.0"
-    - name: jeweler
-      requirements: "~> 1.6.4"
-    - name: rcov
-      requirements: ">= 0"
     runtime: []
 - name: bio-cnls_screenscraper
   downloads: 10521
@@ -4363,6 +4327,42 @@
     - name: rdoc
       requirements: "~> 3.12"
     - name: shoulda
+      requirements: ">= 0"
+    runtime: []
+- name: bio-qtlHD
+  downloads: 3388
+  version: 0.0.1.alpha.1
+  version_created_at: '2011-11-16T12:48:33.862Z'
+  version_downloads: 3388
+  platform: ruby
+  ruby_abi:
+  authors: Pjotr Prins, Danny Arends, Karl Broman
+  info: Ruby tools and scripts for QTL mapping, part of the qtlHD project
+  licenses:
+  metadata:
+    homepage_uri: http://github.com/pjotrp/bioruby-qtlHD
+  yanked: false
+  sha: 13c26344c063e8def83b41a6cfc3bd13cc2afad110cb0fc387eed303adda1a13
+  spec_sha: 40373e310f45945f9766af3e934866a47f616682977c16f8f0bd129a496bb864
+  project_uri: https://rubygems.org/gems/bio-qtlHD
+  gem_uri: https://rubygems.org/gems/bio-qtlHD-0.0.1.alpha.1.gem
+  homepage_uri: http://github.com/pjotrp/bioruby-qtlHD
+  wiki_uri:
+  documentation_uri:
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development:
+    - name: bio
+      requirements: ">= 1.4.2"
+    - name: bundler
+      requirements: "~> 1.0.0"
+    - name: jeweler
+      requirements: "~> 1.6.4"
+    - name: rcov
       requirements: ">= 0"
     runtime: []
 - name: bio-hmmer_model
@@ -4450,10 +4450,10 @@
     - name: bio-logger
       requirements: "~> 1.0"
 - name: bio-hmmer3_report
-  downloads: 9434
+  downloads: 9437
   version: 0.1.0
   version_created_at: '2015-08-06T01:25:37.875Z'
-  version_downloads: 4826
+  version_downloads: 4828
   platform: ruby
   ruby_abi:
   authors: Christian Zmasek, Ben J Woodcroft
@@ -4576,10 +4576,10 @@
     - name: sinatra
       requirements: ">= 1.4.5"
 - name: bio-cd-hit-report
-  downloads: 18362
+  downloads: 18363
   version: 0.1.0
   version_created_at: '2013-04-26T19:38:24.419Z'
-  version_downloads: 5831
+  version_downloads: 5832
   platform: ruby
   ruby_abi:
   authors: George Githinji
@@ -4781,10 +4781,10 @@
       requirements: "~> 2.8.0"
     runtime: []
 - name: bio-polymarker
-  downloads: 1933
+  downloads: 1934
   version: 1.3.3
   version_created_at: '2024-09-26T15:50:49.438Z'
-  version_downloads: 1300
+  version_downloads: 1301
   platform: ruby
   ruby_abi:
   authors: Rob Ellis
@@ -4826,10 +4826,10 @@
     - name: systemu
       requirements: ">= 2.5.2"
 - name: bio-location-rdfize
-  downloads: 4870
+  downloads: 4871
   version: 0.0.0
   version_created_at: '2014-11-10T08:22:26.563Z'
-  version_downloads: 4870
+  version_downloads: 4871
   platform: ruby
   ruby_abi:
   authors: Joachim Baran, Naohisa Goto
@@ -4936,33 +4936,6 @@
     runtime:
     - name: sparql-client
       requirements: "~> 1.1"
-- name: bioruby-bio
-  downloads: 21208
-  version: 1.3.1.5000
-  version_created_at: '2014-08-11T07:28:26.580Z'
-  version_downloads: 4682
-  platform: ruby
-  ruby_abi:
-  authors: BioRuby project
-  info: BioRuby is a library for bioinformatics (biology + information science).
-  licenses: []
-  metadata: {}
-  yanked: false
-  sha: 6f8bf3defd75fd58f6943073f42216a841d2fa05090174e5a7428e2491dc326e
-  spec_sha: 440cc305a4716750f2b7556755873e3463c4f0061ed7cce1067cc283968819f0
-  project_uri: https://rubygems.org/gems/bioruby-bio
-  gem_uri: https://rubygems.org/gems/bioruby-bio-1.3.1.5000.gem
-  homepage_uri: http://bioruby.org/
-  wiki_uri:
-  documentation_uri: https://www.rubydoc.info/gems/bioruby-bio/1.3.1.5000
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development: []
-    runtime: []
 - name: bio-wolf_psort_wrapper
   downloads: 10631
   version: 0.0.3
@@ -5057,6 +5030,33 @@
       requirements: "~> 0.9"
     - name: trollop
       requirements: ">= 0"
+- name: bioruby-bio
+  downloads: 21209
+  version: 1.3.1.5000
+  version_created_at: '2014-08-11T07:28:26.580Z'
+  version_downloads: 4682
+  platform: ruby
+  ruby_abi:
+  authors: BioRuby project
+  info: BioRuby is a library for bioinformatics (biology + information science).
+  licenses: []
+  metadata: {}
+  yanked: false
+  sha: 6f8bf3defd75fd58f6943073f42216a841d2fa05090174e5a7428e2491dc326e
+  spec_sha: 440cc305a4716750f2b7556755873e3463c4f0061ed7cce1067cc283968819f0
+  project_uri: https://rubygems.org/gems/bioruby-bio
+  gem_uri: https://rubygems.org/gems/bioruby-bio-1.3.1.5000.gem
+  homepage_uri: http://bioruby.org/
+  wiki_uri:
+  documentation_uri: https://www.rubydoc.info/gems/bioruby-bio/1.3.1.5000
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development: []
+    runtime: []
 - name: bio-blast-xmlparser
   downloads: 3859
   version: 0.0.0
@@ -5143,10 +5143,10 @@
     - name: bio
       requirements: ">= 1.4.2"
 - name: bio-express_beta_diversity
-  downloads: 8615
+  downloads: 8616
   version: 0.1.0
   version_created_at: '2014-01-21T05:33:41.597Z'
-  version_downloads: 5013
+  version_downloads: 5014
   platform: ruby
   ruby_abi:
   authors: Ben J. Woodcroft
@@ -5210,10 +5210,10 @@
     development: []
     runtime: []
 - name: muscle_bio
-  downloads: 12850
+  downloads: 12852
   version: 0.5.0
   version_created_at: '2022-02-04T20:00:54.375Z'
-  version_downloads: 3253
+  version_downloads: 3254
   platform: ruby
   ruby_abi:
   authors: Michael Clark
@@ -5281,10 +5281,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bio-blast_seq_extract
-  downloads: 5911
+  downloads: 5913
   version: 0.2.5
   version_created_at: '2019-12-20T01:42:41.066Z'
-  version_downloads: 2990
+  version_downloads: 2992
   platform: ruby
   ruby_abi:
   authors: Sishuo Wang
@@ -5318,10 +5318,10 @@
       requirements: "~> 3.0"
     runtime: []
 - name: intermine-bio
-  downloads: 5756
+  downloads: 5759
   version: 0.98.1
   version_created_at: '2011-08-02T13:19:44.373Z'
-  version_downloads: 5756
+  version_downloads: 5759
   platform: ruby
   ruby_abi:
   authors: Alex Kalderimis
@@ -5366,38 +5366,11 @@
     runtime:
     - name: intermine
       requirements: ">= 0"
-- name: jandot-bio
-  downloads: 4084
-  version: 1.2.1
-  version_created_at: '2014-08-11T03:22:52.150Z'
-  version_downloads: 4084
-  platform: ruby
-  ruby_abi:
-  authors: Jan Aerts
-  info: BioRuby is a library for bioinformatics (biology + information science).
-  licenses: []
-  metadata: {}
-  yanked: false
-  sha: 592fdc936d86b6b51da49d39d39e9863a7b08f7e64747d7e97b8d9c3ae54df1a
-  spec_sha: 7de87443a329c0c4d3242a9583ffecd169006d40fb4107992c30bba340a3cd64
-  project_uri: https://rubygems.org/gems/jandot-bio
-  gem_uri: https://rubygems.org/gems/jandot-bio-1.2.1.gem
-  homepage_uri: http://github.com/jandot/bioruby
-  wiki_uri:
-  documentation_uri: https://www.rubydoc.info/gems/jandot-bio/1.2.1
-  mailing_list_uri:
-  source_code_uri:
-  bug_tracker_uri:
-  changelog_uri:
-  funding_uri:
-  dependencies:
-    development: []
-    runtime: []
 - name: bio-samtools-wrapper
-  downloads: 1032
+  downloads: 1033
   version: 2.7.0
   version_created_at: '2024-09-25T14:01:29.076Z'
-  version_downloads: 1032
+  version_downloads: 1033
   platform: ruby
   ruby_abi:
   authors: Rob Ellis
@@ -5434,6 +5407,33 @@
       requirements: ">= 1.4.2"
     - name: bio-svgenes
       requirements: ">= 0.4.1"
+- name: jandot-bio
+  downloads: 4084
+  version: 1.2.1
+  version_created_at: '2014-08-11T03:22:52.150Z'
+  version_downloads: 4084
+  platform: ruby
+  ruby_abi:
+  authors: Jan Aerts
+  info: BioRuby is a library for bioinformatics (biology + information science).
+  licenses: []
+  metadata: {}
+  yanked: false
+  sha: 592fdc936d86b6b51da49d39d39e9863a7b08f7e64747d7e97b8d9c3ae54df1a
+  spec_sha: 7de87443a329c0c4d3242a9583ffecd169006d40fb4107992c30bba340a3cd64
+  project_uri: https://rubygems.org/gems/jandot-bio
+  gem_uri: https://rubygems.org/gems/jandot-bio-1.2.1.gem
+  homepage_uri: http://github.com/jandot/bioruby
+  wiki_uri:
+  documentation_uri: https://www.rubydoc.info/gems/jandot-bio/1.2.1
+  mailing_list_uri:
+  source_code_uri:
+  bug_tracker_uri:
+  changelog_uri:
+  funding_uri:
+  dependencies:
+    development: []
+    runtime: []
 - name: bio-emboss_six_frame_nucleotide_sequences
   downloads: 6338
   version: 0.1.0
@@ -5616,10 +5616,10 @@
       requirements: ">= 0"
     runtime: []
 - name: bioruby-phyloxml
-  downloads: 4917
+  downloads: 4918
   version: 1.0.0
   version_created_at: '2016-06-15T15:02:23.934Z'
-  version_downloads: 4917
+  version_downloads: 4918
   platform: ruby
   ruby_abi:
   authors: Diana Jaunzeikare, Clayton Wheeler, BioRuby project
@@ -5655,10 +5655,10 @@
     - name: libxml-ruby
       requirements: "~> 2.8"
 - name: eutils
-  downloads: 21922
+  downloads: 21923
   version: 0.2.1
   version_created_at: '2013-06-27T20:08:20.771Z'
-  version_downloads: 5119
+  version_downloads: 5120
   platform: ruby
   ruby_abi:
   authors: Joon Lee, aka seouri
@@ -5688,10 +5688,10 @@
     - name: activesupport
       requirements: ">= 3.0.0"
 - name: sferik
-  downloads: 346
+  downloads: 348
   version: 0.0.1
   version_created_at: '2026-10-08T17:48:54.331Z'
-  version_downloads: 346
+  version_downloads: 348
   platform: ruby
   ruby_abi:
   authors: Erik Berlin
@@ -5724,10 +5724,10 @@
     development: []
     runtime: []
 - name: psx
-  downloads: 416
+  downloads: 417
   version: 0.1.0
   version_created_at: '2026-05-14T22:49:05.315Z'
-  version_downloads: 416
+  version_downloads: 417
   platform: ruby
   ruby_abi:
   authors: Chris Hasiński
@@ -5768,10 +5768,10 @@
     - name: ruby-sdl2
       requirements: "~> 0.3"
 - name: espaco-invisivel
-  downloads: 469
+  downloads: 471
   version: 1.0.0
   version_created_at: '2026-12-08T06:26:56.467Z'
-  version_downloads: 469
+  version_downloads: 471
   platform: ruby
   ruby_abi:
   authors: Fonte de Letra
@@ -5802,10 +5802,10 @@
     development: []
     runtime: []
 - name: fanowl
-  downloads: 365
+  downloads: 371
   version: 0.1.0
   version_created_at: '2026-12-20T18:31:58.546Z'
-  version_downloads: 365
+  version_downloads: 371
   platform: ruby
   ruby_abi:
   authors: FanOwl
@@ -5839,10 +5839,10 @@
     development: []
     runtime: []
 - name: htslib
-  downloads: 31322
-  version: 0.6.0
-  version_created_at: '2026-08-22T12:50:58.561Z'
-  version_downloads: 709
+  downloads: 31593
+  version: 0.7.0
+  version_created_at: '2026-12-25T12:02:50.852Z'
+  version_downloads: 178
   platform: ruby
   ruby_abi:
   authors: kojix2
@@ -5852,13 +5852,13 @@
   metadata:
     msys2_mingw_dependencies: htslib
   yanked: false
-  sha: 2bcfb80dd2167aeb7b7b2c843e7d0b41cb2888e9add6594141ea56329ccb3158
-  spec_sha: 32cc42620bdcc2271f6ec4f9ea52d0d0443c2e275aa0c58513cf93d3d9a17506
+  sha: 11f0382aad4ca49dcab6c58da069f34a381f2ac509e13827f78b7a8a84a61833
+  spec_sha: 07d8f38f3ae884703f9cff690cc55c6ef63ed0b47485d15c3d7258b03ac51966
   project_uri: https://rubygems.org/gems/htslib
-  gem_uri: https://rubygems.org/gems/htslib-0.6.0.gem
+  gem_uri: https://rubygems.org/gems/htslib-0.7.0.gem
   homepage_uri: https://github.com/kojix2/ruby-htslib
   wiki_uri:
-  documentation_uri: https://www.rubydoc.info/gems/htslib/0.6.0
+  documentation_uri: https://www.rubydoc.info/gems/htslib/0.7.0
   mailing_list_uri:
   source_code_uri:
   bug_tracker_uri:
